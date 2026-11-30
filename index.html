@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maya Okafor · Data Scientist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#12171f; --surface:#1a212c; --line:#2c3644;
+  --text:#e8e3d8; --muted:#9aa3b0; --accent:#8ec5e6;
+  --mono:"Courier Prime","Courier New",Courier,monospace;
+  --nav-h:60px;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--nav-h)}
+body{background:var(--bg);color:var(--text);font-family:var(--mono);font-size:1.0625rem;line-height:1.7;min-height:100vh;display:flex;flex-direction:column}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{width:min(100% - 2.5rem,46rem);margin-inline:auto}
+
+/* Navigation */
+.nav{position:sticky;top:0;z-index:20;height:var(--nav-h);background:rgba(18,23,31,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:700;text-decoration:none}
+.menu{list-style:none;padding:0;display:flex;gap:.25rem}
+.menu a,.menu button{font:inherit;color:var(--text);background:none;border:0;cursor:pointer;text-decoration:none;display:block;padding:.5rem .9rem;border-radius:4px}
+.menu a:hover,.menu button:hover,.menu a:focus-visible,.menu button:focus-visible{background:var(--surface);color:var(--accent)}
+.has-sub{position:relative}
+.has-sub>button::after{content:"";display:inline-block;width:.4em;height:.4em;margin-left:.5em;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-.15em) rotate(45deg);transition:transform .2s}
+.has-sub.open>button::after{transform:translateY(0) rotate(225deg)}
+.sub{list-style:none;padding:.4rem;display:none;background:var(--surface);border:1px solid var(--line);border-radius:6px}
+.sub a{padding:.55rem .8rem;white-space:nowrap;font-size:.95rem}
+.sub small{display:block;color:var(--muted);font-size:.8rem;line-height:1.4}
+.has-sub.open>.sub{display:block}
+.toggle{display:none}
+
+@media (min-width:761px){
+  .sub{position:absolute;top:100%;left:0;min-width:17rem;margin-top:.2rem;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+  .has-sub:hover>.sub{display:block}
+  .has-sub:hover>button::after{transform:translateY(0) rotate(225deg)}
+}
+@media (max-width:760px){
+  .toggle{display:block;font:inherit;color:var(--text);background:none;border:1px solid var(--line);border-radius:4px;padding:.3rem .8rem;cursor:pointer}
+  .menu{display:none;position:absolute;top:var(--nav-h);left:0;right:0;flex-direction:column;gap:0;padding:.75rem 1.25rem 1.25rem;background:var(--bg);border-bottom:1px solid var(--line)}
+  .menu.open{display:flex}
+  .menu a,.menu button{width:100%;text-align:left;padding:.8rem .5rem}
+  .sub{margin:.25rem 0 .5rem .5rem}
+}
+
+/* Hero */
+.hero{padding:clamp(4rem,12vw,8rem) 0 clamp(3rem,8vw,5rem)}
+.hero h1{font-size:clamp(2rem,6.5vw,3.4rem);line-height:1.15;letter-spacing:-.02em;margin-bottom:1.5rem;min-height:2.4em}
+.cursor{display:inline-block;width:.55em;height:1em;margin-left:.1em;background:var(--accent);vertical-align:-.12em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero p{max-width:38rem;color:var(--muted)}
+.hero p+p{margin-top:1rem}
+.hero strong{color:var(--text);font-weight:400}
+.actions{margin-top:2.25rem;display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.65rem 1.2rem;border:1px solid var(--accent);border-radius:4px;text-decoration:none}
+.btn.primary{background:var(--accent);color:var(--bg);font-weight:700}
+.btn:hover{background:var(--surface);color:var(--accent)}
+.btn.primary:hover{background:#a9d4ee;color:var(--bg)}
+
+/* Sections */
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font-size:1.5rem;margin-bottom:1.5rem}
+.projects{list-style:none;padding:0}
+.projects li{border-bottom:1px dashed var(--line)}
+.projects a{display:block;padding:1.1rem 0;text-decoration:none}
+.projects b{display:block;font-weight:700}
+.projects a:hover b{color:var(--accent)}
+.projects span{color:var(--muted);font-size:.95rem}
+#about p{color:var(--muted);max-width:38rem}
+#about p+p{margin-top:1rem}
+.skills{margin-top:1.5rem;color:var(--text);font-size:.95rem}
+
+/* Footer */
+footer{margin-top:auto;border-top:1px solid var(--line);padding:2.5rem 0;background:var(--surface)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;align-items:center}
+footer p{color:var(--muted);font-size:.95rem}
+footer nav{display:flex;gap:1.5rem}
+footer a{color:var(--accent);text-underline-offset:4px}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cursor{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#home">maya.okafor</a>
+    <button class="toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul class="menu" id="menu">
+      <li><a href="#home">Home</a></li>
+      <li class="has-sub">
+        <button aria-expanded="false" aria-haspopup="true">Projects</button>
+        <ul class="sub">
+          <li><a href="projects/churn-prediction.html">Churn prediction<small>Gradient boosting, SHAP</small></a></li>
+          <li><a href="projects/demand-forecasting.html">Demand forecasting<small>Hierarchical time series</small></a></li>
+          <li><a href="projects/support-ticket-nlp.html">Support ticket triage<small>Text classification</small></a></li>
+          <li><a href="#projects">All projects</a></li>
+        </ul>
+      </li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="home">
+  <div class="wrap hero">
+    <h1><span id="typed" data-text="I turn messy data into decisions people trust."></span><span class="cursor" aria-hidden="true"></span></h1>
+    <p>I'm Maya, a data scientist with <strong>six years</strong> in retail and healthcare analytics. I build forecasting and classification models that ship to production and get used.</p>
+    <p>Recent work cut customer churn by <strong>14%</strong> and trimmed inventory waste by <strong>$2.1M</strong> a year.</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn" href="mailto:maya@example.com">Email me</a>
+    </div>
+  </div>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <ul class="projects">
+        <li><a href="projects/churn-prediction.html"><b>Churn prediction</b><span>Found at-risk subscribers 30 days earlier, with explanations account managers could act on.</span></a></li>
+        <li><a href="projects/demand-forecasting.html"><b>Demand forecasting</b><span>Weekly forecasts for 4,000 products across 120 stores, reconciled up the hierarchy.</span></a></li>
+        <li><a href="projects/support-ticket-nlp.html"><b>Support ticket triage</b><span>Routes incoming tickets by topic and urgency, saving the support team about 20 hours a week.</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <p>I started in statistics and moved into machine learning because I like questions that have real consequences. I care most about clear problem framing, honest evaluation, and handing teams something they can maintain.</p>
+      <p>Away from the keyboard I run trails and repair old mechanical typewriters.</p>
+      <p class="skills">Python · SQL · scikit-learn · PyTorch · dbt · Airflow</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Open to data science roles and consulting.</p>
+    <nav aria-label="Contact">
+      <a href="https://www.linkedin.com/in/your-name" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/your-name" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+// Typewriter: runs once on load
+(function(){
+  var el=document.getElementById('typed'),text=el.dataset.text,i=0;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=text;return;}
+  (function type(){
+    el.textContent=text.slice(0,++i);
+    if(i<text.length)setTimeout(type,45);
+  })();
+})();
+
+// Menus
+var menu=document.getElementById('menu'),
+    toggle=document.querySelector('.toggle'),
+    sub=document.querySelector('.has-sub'),
+    subBtn=sub.querySelector('button');
+
+function setSub(open){sub.classList.toggle('open',open);subBtn.setAttribute('aria-expanded',open);}
+toggle.addEventListener('click',function(){
+  var open=menu.classList.toggle('open');
+  toggle.setAttribute('aria-expanded',open);
+});
+subBtn.addEventListener('click',function(e){e.stopPropagation();setSub(!sub.classList.contains('open'));});
+document.addEventListener('click',function(e){if(!sub.contains(e.target))setSub(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){setSub(false);subBtn.focus();}});
+menu.addEventListener('click',function(e){
+  if(e.target.tagName==='A'){menu.classList.remove('open');toggle.setAttribute('aria-expanded',false);setSub(false);}
+});
+</script>
+</body>
+</html>
