@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Maya Okafor · Data Scientist</title>
+<title>Jonah Egbert · Actuarial Science Student</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -67,6 +67,14 @@ a{color:inherit}
 /* Sections */
 section{padding:3.5rem 0;border-top:1px solid var(--line)}
 h2{font-size:1.5rem;margin-bottom:1.5rem}
+.featured{display:block;text-decoration:none;padding:1.5rem;margin-bottom:2rem;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px}
+.featured:hover{border-color:var(--accent)}
+.featured h3{font-size:1.35rem;margin:.25rem 0 .75rem}
+.featured:hover h3{color:var(--accent)}
+.featured p{color:var(--muted)}
+.featured .tag{color:var(--accent);font-size:.9rem}
+.featured .go{display:inline-block;margin-top:1rem;color:var(--accent)}
+.more{color:var(--muted);font-size:.95rem;margin-bottom:.25rem}
 .projects{list-style:none;padding:0}
 .projects li{border-bottom:1px dashed var(--line)}
 .projects a{display:block;padding:1.1rem 0;text-decoration:none}
@@ -91,16 +99,17 @@ footer a{color:var(--accent);text-underline-offset:4px}
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#home">maya.okafor</a>
+    <a class="brand" href="#home">jonah.egbert</a>
     <button class="toggle" aria-expanded="false" aria-controls="menu">Menu</button>
     <ul class="menu" id="menu">
       <li><a href="#home">Home</a></li>
       <li class="has-sub">
         <button aria-expanded="false" aria-haspopup="true">Projects</button>
         <ul class="sub">
-          <li><a href="projects/churn-prediction.html">Churn prediction<small>Gradient boosting, SHAP</small></a></li>
-          <li><a href="projects/demand-forecasting.html">Demand forecasting<small>Hierarchical time series</small></a></li>
-          <li><a href="projects/support-ticket-nlp.html">Support ticket triage<small>Text classification</small></a></li>
+          <li><a href="projects/mapping-the-wild.html">Mapping the Wild<small>Featured: trail ratings in R</small></a></li>
+          <li><a href="projects/mortality-tables.html">Mortality table analysis<small>Life tables in R</small></a></li>
+          <li><a href="projects/insurance-simulation.html">Insurance claims simulation<small>Monte Carlo in R</small></a></li>
+          <li><a href="projects/loan-amortization.html">Loan amortization calculator<small>Financial math in R</small></a></li>
           <li><a href="#projects">All projects</a></li>
         </ul>
       </li>
@@ -111,22 +120,29 @@ footer a{color:var(--accent);text-underline-offset:4px}
 
 <main id="home">
   <div class="wrap hero">
-    <h1><span id="typed" data-text="I turn messy data into decisions people trust."></span><span class="cursor" aria-hidden="true"></span></h1>
-    <p>I'm Maya, a data scientist with <strong>six years</strong> in retail and healthcare analytics. I build forecasting and classification models that ship to production and get used.</p>
-    <p>Recent work cut customer churn by <strong>14%</strong> and trimmed inventory waste by <strong>$2.1M</strong> a year.</p>
+    <h1><span id="typed" data-text="I'm learning to put numbers on uncertainty."></span><span class="cursor" aria-hidden="true"></span></h1>
+    <p>I'm Jonah, a <strong>sophomore at Brigham Young University</strong> studying Actuarial Science. I've already passed <strong>Exam FM</strong>, and I like turning risk, probability and messy data into clear answers.</p>
+    <p>I don't have in-field work experience yet, so I'm building it through coursework, personal projects in R and exam prep. I'm looking for my first actuarial or data internship.</p>
     <div class="actions">
       <a class="btn primary" href="#projects">See my projects</a>
-      <a class="btn" href="mailto:maya@example.com">Email me</a>
+      <a class="btn" href="mailto:jonah@example.com">Email me</a>
     </div>
   </div>
 
   <section id="projects">
     <div class="wrap">
       <h2>Projects</h2>
+      <a class="featured" href="projects/mapping-the-wild.html">
+        <span class="tag">Featured project</span>
+        <h3>Mapping the Wild</h3>
+        <p>A case study on trail appeal across national parks. Using R, I modeled what drives hiker ratings, including trail length, elevation gain, route type, and features like waterfalls, wildlife and views, then ranked the parks after adjusting for difficulty.</p>
+        <span class="go">Read the case study &rarr;</span>
+      </a>
+      <p class="more">More projects</p>
       <ul class="projects">
-        <li><a href="projects/churn-prediction.html"><b>Churn prediction</b><span>Found at-risk subscribers 30 days earlier, with explanations account managers could act on.</span></a></li>
-        <li><a href="projects/demand-forecasting.html"><b>Demand forecasting</b><span>Weekly forecasts for 4,000 products across 120 stores, reconciled up the hierarchy.</span></a></li>
-        <li><a href="projects/support-ticket-nlp.html"><b>Support ticket triage</b><span>Routes incoming tickets by topic and urgency, saving the support team about 20 hours a week.</span></a></li>
+        <li><a href="projects/mortality-tables.html"><b>Mortality table analysis</b><span>Built life tables from public data and compared survival rates across age groups.</span></a></li>
+        <li><a href="projects/insurance-simulation.html"><b>Insurance claims simulation</b><span>Simulated claim counts and sizes to see how premiums hold up when risk shifts.</span></a></li>
+        <li><a href="projects/loan-amortization.html"><b>Loan amortization calculator</b><span>Compares repayment schedules and total interest for different loan terms, using ideas from Exam FM.</span></a></li>
       </ul>
     </div>
   </section>
@@ -134,19 +150,19 @@ footer a{color:var(--accent);text-underline-offset:4px}
   <section id="about">
     <div class="wrap">
       <h2>About</h2>
-      <p>I started in statistics and moved into machine learning because I like questions that have real consequences. I care most about clear problem framing, honest evaluation, and handing teams something they can maintain.</p>
-      <p>Away from the keyboard I run trails and repair old mechanical typewriters.</p>
-      <p class="skills">Python · SQL · scikit-learn · PyTorch · dbt · Airflow</p>
+      <p>I'm a sophomore at BYU in Provo, Utah, majoring in Actuarial Science. I chose it because I enjoy probability and want my math to help people plan for the unexpected.</p>
+      <p>I passed Exam FM and am preparing for my next exam. R is the only language I code in so far, and I'm using it to practice on real data. Away from my desk I like hiking in the Wasatch and listening to music, and I play the euphonium.</p>
+      <p class="skills">R · Financial mathematics · Probability · Statistics</p>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p>Open to data science roles and consulting.</p>
+    <p>Looking for actuarial and data internships.</p>
     <nav aria-label="Contact">
-      <a href="https://www.linkedin.com/in/your-name" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/your-name" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/jonah-egbert" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/jonah-egbert" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </div>
 </footer>
