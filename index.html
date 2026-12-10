@@ -74,13 +74,6 @@ h2{font-size:1.5rem;margin-bottom:1.5rem}
 .featured p{color:var(--muted)}
 .featured .tag{color:var(--accent);font-size:.9rem}
 .featured .go{display:inline-block;margin-top:1rem;color:var(--accent)}
-.more{color:var(--muted);font-size:.95rem;margin-bottom:.25rem}
-.projects{list-style:none;padding:0}
-.projects li{border-bottom:1px dashed var(--line)}
-.projects a{display:block;padding:1.1rem 0;text-decoration:none}
-.projects b{display:block;font-weight:700}
-.projects a:hover b{color:var(--accent)}
-.projects span{color:var(--muted);font-size:.95rem}
 #about p{color:var(--muted);max-width:38rem}
 #about p+p{margin-top:1rem}
 .skills{margin-top:1.5rem;color:var(--text);font-size:.95rem}
@@ -106,10 +99,7 @@ footer a{color:var(--accent);text-underline-offset:4px}
       <li class="has-sub">
         <button aria-expanded="false" aria-haspopup="true">Projects</button>
         <ul class="sub">
-          <li><a href="projects/mapping-the-wild.html">Mapping the Wild<small>Featured: trail ratings in R</small></a></li>
-          <li><a href="projects/mortality-tables.html">Mortality table analysis<small>Life tables in R</small></a></li>
-          <li><a href="projects/insurance-simulation.html">Insurance claims simulation<small>Monte Carlo in R</small></a></li>
-          <li><a href="projects/loan-amortization.html">Loan amortization calculator<small>Financial math in R</small></a></li>
+          <li><a href="Mapping_the_Wild.html">Mapping the Wild<small>Featured: trail ratings in R</small></a></li>
           <li><a href="#projects">All projects</a></li>
         </ul>
       </li>
@@ -132,18 +122,12 @@ footer a{color:var(--accent);text-underline-offset:4px}
   <section id="projects">
     <div class="wrap">
       <h2>Projects</h2>
-      <a class="featured" href="projects/mapping-the-wild.html">
+      <a class="featured" href="Mapping_the_Wild.html">
         <span class="tag">Featured project</span>
         <h3>Mapping the Wild</h3>
         <p>A case study on trail appeal across national parks. Using R, I modeled what drives hiker ratings, including trail length, elevation gain, route type, and features like waterfalls, wildlife and views, then ranked the parks after adjusting for difficulty.</p>
         <span class="go">Read the case study &rarr;</span>
       </a>
-      <p class="more">More projects</p>
-      <ul class="projects">
-        <li><a href="projects/mortality-tables.html"><b>Mortality table analysis</b><span>Built life tables from public data and compared survival rates across age groups.</span></a></li>
-        <li><a href="projects/insurance-simulation.html"><b>Insurance claims simulation</b><span>Simulated claim counts and sizes to see how premiums hold up when risk shifts.</span></a></li>
-        <li><a href="projects/loan-amortization.html"><b>Loan amortization calculator</b><span>Compares repayment schedules and total interest for different loan terms, using ideas from Exam FM.</span></a></li>
-      </ul>
     </div>
   </section>
 
